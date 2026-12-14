@@ -1,5 +1,5 @@
+using System.Text.Encodings.Web;
 using System.Text.Json;
-using System.Text.Json.Serialization;
 using MemoryLane.Api.Models;
 
 namespace MemoryLane.Api.Services;
@@ -11,7 +11,7 @@ public class MemoryService
     private static readonly JsonSerializerOptions JsonOptions = new(JsonSerializerDefaults.Web)
     {
         WriteIndented = true,
-        Converters = { new JsonStringEnumConverter() }
+        Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping // keep ' and accents readable in the file
     };
 
     private readonly string _filePath;
