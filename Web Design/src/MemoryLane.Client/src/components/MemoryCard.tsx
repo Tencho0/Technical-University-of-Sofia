@@ -1,0 +1,57 @@
+import Card from '@mui/material/Card'
+import type { CSSProperties } from 'react'
+import { Link } from 'react-router'
+import { CATEGORY_LABELS, formatDate, type MemoryInput } from '../types/memory'
+
+interface MemoryCardProps {
+  /** A saved memory (with id) links to its page; a draft (without id) is shown as a preview */
+  memory: Partial<MemoryInput> & { id?: number }
+  /** Rotation in degrees; by default every card gets its own slight tilt */
+  tilt?: number
+  className?: string
+  style?: CSSProperties
+}
+
+const TILTS = [-1.8, 1.2, -0.7, 2, -1.3, 0.8]
+
+export function tiltFor(id = 0) {
+  return TILTS[id % TILTS.length]
+}
+
+export default function MemoryCard({ memory, tilt, className = '', style }: MemoryCardProps) {
+  const rotation = tilt ?? tiltFor(memory.id)
+  const linkProps = memory.id !== undefined ? { component: Link, to: `/memories/${memory.id}` } : {}
+
+  return (
+    <Card
+      {...linkProps}
+      elevation={0}
+      className={`polaroid ${className}`}
+      style={{ '--tilt': `${rotation}deg`, ...style } as CSSProperties}
+    >
+      <div className="polaroid-photo">
+        {memory.imageUrl && (
+          <img
+            src={memory.imageUrl}
+            alt=""
+            loading="lazy"
+            onError={(e) => (e.currentTarget.style.visibility = 'hidden')}
+            onLoad={(e) => (e.currentTarget.style.visibility = 'visible')}
+          />
+        )}
+      </div>
+
+      <div className="px-1 pt-4 pb-5">
+        <h3 className="line-clamp-2 text-[1.3rem] font-[450] text-navy">
+          {memory.title?.trim() || <span className="text-mist">Untitled memory</span>}
+        </h3>
+        <div className="mt-2.5 flex items-baseline justify-between gap-3 text-[0.9rem] text-slate">
+          <span>{memory.memoryDate ? formatDate(memory.memoryDate) : 'No date yet'}</span>
+          {memory.category && (
+            <span className="font-semibold text-accent-deep">{CATEGORY_LABELS[memory.category]}</span>
+          )}
+        </div>
+      </div>
+    </Card>
+  )
+}
