@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "title": "Seven Rila Lakes at sunrise",
+    "description": "We left Sofia at 4 a.m. and caught the first lift up from Panichishte. By the time we reached the Eye lake the fog had lifted and we could count all seven below us.",
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2022-08-13",
+    "location": "Rila Mountains, Bulgaria",
+    "category": "Travel"
+  },
+  {
+    "id": 2,
+    "title": "Easter at Grandma's",
+    "description": "Grandma insisted on dyeing the eggs herself again and won the egg fight for the third year running. Twelve of us around one table, and still too much kozunak left over.",
+    "imageUrl": "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2022-04-24",
+    "location": "Gabrovo, Bulgaria",
+    "category": "Family"
+  },
+  {
+    "id": 3,
+    "title": "Hills of Rock weekend",
+    "description": "Four of us in one tiny car, singing the whole way there and losing our voices by the second night. Ivo still claims he caught the drummer's stick.",
+    "imageUrl": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2023-07-08",
+    "location": "Plovdiv, Bulgaria",
+    "category": "Friends"
+  },
+  {
+    "id": 4,
+    "title": "My first half marathon",
+    "description": "21.1 km in 2:04. The last kilometre hurt more than the rest of the race combined, but seeing Mom at the finish line made it worth it.",
+    "imageUrl": "https://images.unsplash.com/photo-1452626038306-9aae5e071dd3?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2023-10-15",
+    "location": "Sofia, Bulgaria",
+    "category": "Achievements"
+  },
+  {
+    "id": 5,
+    "title": "Tram 28 through Lisbon",
+    "description": "We rode the old yellow tram up to Alfama twice, because the first time we were squeezed against the door and saw nothing. Ended the day with pastéis de nata on the steps of a miradouro.",
+    "imageUrl": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2024-04-20",
+    "location": "Lisbon, Portugal",
+    "category": "Travel"
+  },
+  {
+    "id": 6,
+    "title": "Christmas Eve at home",
+    "description": "Mom made the full Badni vecher table, an odd number of dishes and no meat, just like every year. Dad read the fortunes from the banitsa and apparently next year I'm getting rich.",
+    "imageUrl": "https://images.unsplash.com/photo-1482517967863-00e15c9b44be?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2024-12-24",
+    "location": "Veliko Tarnovo, Bulgaria",
+    "category": "Family"
+  },
+  {
+    "id": 7,
+    "title": "Graduation day",
+    "description": "Four years, one thesis and far too many night buses. We threw our caps in front of the main building and nobody managed to catch their own.",
+    "imageUrl": "https://images.unsplash.com/photo-1627556704290-2b1f5853ff78?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2025-07-04",
+    "location": "Technical University of Sofia, Bulgaria",
+    "category": "Achievements"
+  },
+  {
+    "id": 8,
+    "title": "Campfire at Karadere",
+    "description": "Three days on the wild beach with no phone signal. Someone brought a guitar nobody could really play, and we sang anyway until the fire burned out.",
+    "imageUrl": "https://images.unsplash.com/photo-1475483768296-6163e08872a1?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2025-08-16",
+    "location": "Karadere Beach, Bulgaria",
+    "category": "Friends"
+  },
+  {
+    "id": 9,
+    "title": "Slow Sunday coffee",
+    "description": "First properly cold Sunday of the year. Met Lora at our usual place near Doctor's Garden, ordered two flat whites and stayed long enough to order two more.",
+    "imageUrl": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80&auto=format&fit=crop",
+    "memoryDate": "2025-11-09",
+    "location": "Sofia, Bulgaria",
+    "category": "EverydayLife"
+  }
+]
