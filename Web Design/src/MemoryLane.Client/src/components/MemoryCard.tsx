@@ -14,7 +14,7 @@ interface MemoryCardProps {
 
 const TILTS = [-1.8, 1.2, -0.7, 2, -1.3, 0.8]
 
-export function tiltFor(id = 0) {
+function tiltFor(id = 0) {
   return TILTS[id % TILTS.length]
 }
 

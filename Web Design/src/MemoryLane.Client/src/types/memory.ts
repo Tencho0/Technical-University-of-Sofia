@@ -24,6 +24,12 @@ export interface Memory {
 /** The fields sent to the API when creating or editing a memory */
 export type MemoryInput = Omit<Memory, 'id'>
 
+/** Returns a sorted copy; ISO dates sort correctly as plain strings */
+export function sortByDate(memories: Memory[], order: 'newest' | 'oldest'): Memory[] {
+  const direction = order === 'newest' ? -1 : 1
+  return [...memories].sort((a, b) => direction * a.memoryDate.localeCompare(b.memoryDate))
+}
+
 /** "2024-07-14" -> "14 July 2024" (parsed as a local date, so the day never shifts) */
 export function formatDate(isoDate: string): string {
   const [year, month, day] = isoDate.split('-').map(Number)

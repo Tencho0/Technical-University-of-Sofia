@@ -110,7 +110,7 @@
 
   /* Home page: photos drop onto the desk one after another */
   .settle {
-    animation: settle 900ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+    animation: settle 900ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
     animation-delay: var(--delay, 0ms);
   }
 
