@@ -45,10 +45,10 @@ export default function MemoryCard({ memory, tilt, className = '', style }: Memo
         <h3 className="line-clamp-2 text-[1.3rem] font-[450] text-navy">
           {memory.title?.trim() || <span className="text-mist">Untitled memory</span>}
         </h3>
-        <div className="mt-2.5 flex items-baseline justify-between gap-3 text-[0.9rem] text-slate">
-          <span>{memory.memoryDate ? formatDate(memory.memoryDate) : 'No date yet'}</span>
+        <div className="mt-2.5 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-[0.9rem] text-slate">
+          <span className="whitespace-nowrap">{memory.memoryDate ? formatDate(memory.memoryDate) : 'No date yet'}</span>
           {memory.category && (
-            <span className="font-semibold text-accent-deep">{CATEGORY_LABELS[memory.category]}</span>
+            <span className="font-semibold whitespace-nowrap text-accent-deep">{CATEGORY_LABELS[memory.category]}</span>
           )}
         </div>
       </div>

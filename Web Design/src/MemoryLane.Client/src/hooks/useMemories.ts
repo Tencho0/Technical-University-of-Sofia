@@ -47,10 +47,7 @@ export function useDeleteMemory() {
     mutationFn: async (id: number) => {
       await api.delete(`/memories/${id}`)
     },
-    onSuccess: (_data, id) => {
-      // Drop the deleted memory from the cache and refresh only the list
-      queryClient.removeQueries({ queryKey: [...memoriesKey, id] })
-      return queryClient.invalidateQueries({ queryKey: memoriesKey, exact: true })
-    },
+    // Refresh only the list; the deleted memory's own page is left right after this
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: memoriesKey, exact: true }),
   })
 }

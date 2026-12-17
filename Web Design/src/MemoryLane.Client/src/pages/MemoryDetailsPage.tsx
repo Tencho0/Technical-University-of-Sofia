@@ -51,7 +51,7 @@ export default function MemoryDetailsPage() {
             <img src={memory.imageUrl} alt={memory.title} />
           </div>
           <figcaption className="px-1 pt-5 pb-7 text-center font-display text-xl text-slate italic">
-            {memory.location || formatDate(memory.memoryDate)}
+            {formatDate(memory.memoryDate)}
           </figcaption>
         </figure>
 

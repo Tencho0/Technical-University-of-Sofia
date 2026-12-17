@@ -9,7 +9,7 @@ import { sortByDate } from '../types/memory'
 // Where each photo of the stack lies on the "desk", from the back to the front
 const STACK = [
   { left: '0%', top: '8%', tilt: -9, delay: 0 },
-  { left: '40%', top: '0%', tilt: 7, delay: 160 },
+  { left: '38%', top: '0%', tilt: 7, delay: 160 },
   { left: '19%', top: '17%', tilt: -2.5, delay: 320 },
 ]
 
@@ -51,7 +51,7 @@ export default function HomePage() {
         )}
 
         {latest.length > 0 && (
-          <div className="relative mx-auto aspect-[1/1.02] w-full max-w-[470px]">
+          <div className="relative mx-auto aspect-[1/1.02] w-full max-w-[540px]">
             {latest.map((memory, index) => {
               const place = STACK[index + (STACK.length - latest.length)]
               return (
@@ -59,7 +59,7 @@ export default function HomePage() {
                   key={memory.id}
                   memory={memory}
                   tilt={place.tilt}
-                  className="settle absolute w-[58%] hover:z-10 focus-visible:z-10"
+                  className="settle absolute w-[60%] sm:w-[58%] hover:z-10 focus-visible:z-10"
                   style={{ left: place.left, top: place.top, '--delay': `${place.delay}ms` } as CSSProperties}
                 />
               )
