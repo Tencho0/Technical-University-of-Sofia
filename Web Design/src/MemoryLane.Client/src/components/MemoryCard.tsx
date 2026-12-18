@@ -26,7 +26,7 @@ export default function MemoryCard({ memory, tilt, className = '', style }: Memo
     <Card
       {...linkProps}
       elevation={0}
-      className={`polaroid ${className}`}
+      className={`polaroid @container ${className}`}
       style={{ '--tilt': `${rotation}deg`, ...style } as CSSProperties}
     >
       <div className="polaroid-photo">
@@ -41,11 +41,12 @@ export default function MemoryCard({ memory, tilt, className = '', style }: Memo
         )}
       </div>
 
-      <div className="px-1 pt-4 pb-5">
-        <h3 className="line-clamp-2 text-[1.3rem] font-[450] text-navy">
+      {/* Caption sizes follow the card width, so small cards on phones stay readable */}
+      <div className="polaroid-caption px-0.5 pt-3 pb-4 @[14rem]:px-1 @[14rem]:pt-4 @[14rem]:pb-5">
+        <h3 className="line-clamp-2 text-[1.05rem] leading-tight font-[450] @[14rem]:text-[1.3rem] text-navy">
           {memory.title?.trim() || <span className="text-mist">Untitled memory</span>}
         </h3>
-        <div className="mt-2.5 flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1 text-[0.9rem] text-slate">
+        <div className="mt-2 flex flex-col gap-0.5 @[14rem]:flex-row @[14rem]:flex-wrap @[14rem]:items-baseline @[14rem]:justify-between @[14rem]:gap-x-3 text-[0.8rem] text-slate @[14rem]:mt-2.5 @[14rem]:text-[0.9rem]">
           <span className="whitespace-nowrap">{memory.memoryDate ? formatDate(memory.memoryDate) : 'No date yet'}</span>
           {memory.category && (
             <span className="font-semibold whitespace-nowrap text-accent-deep">{CATEGORY_LABELS[memory.category]}</span>

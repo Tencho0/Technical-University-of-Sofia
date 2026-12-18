@@ -95,16 +95,16 @@ export default function MemoriesPage() {
               }
             />
           ) : (
-            <div className="mt-12 flex flex-col gap-14">
+            <div className="mt-10 flex flex-col gap-12 sm:mt-12 sm:gap-14">
               {groupByYear(visible).map((group) => (
                 <section
                   key={group.year}
-                  className="grid gap-8 border-t border-dashed border-line pt-8 lg:grid-cols-[170px_minmax(0,1fr)] lg:gap-10"
+                  className="grid gap-6 border-t border-dashed border-line pt-6 sm:gap-8 sm:pt-8 lg:grid-cols-[170px_minmax(0,1fr)] lg:gap-10"
                 >
-                  <h2 className="self-start text-6xl font-[300] text-navy lg:sticky lg:top-28 lg:text-7xl">
+                  <h2 className="self-start text-5xl font-[300] sm:text-6xl text-navy lg:sticky lg:top-28 lg:text-7xl">
                     {group.year}
                   </h2>
-                  <ul className="grid gap-x-8 gap-y-12 sm:grid-cols-2 xl:grid-cols-3">
+                  <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-8 sm:gap-y-12 xl:grid-cols-3">
                     {group.memories.map((memory) => (
                       <li key={memory.id}>
                         <MemoryCard memory={memory} />

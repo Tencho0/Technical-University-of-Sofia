@@ -36,7 +36,6 @@
 
   body {
     min-height: 100vh;
-    overflow-x: clip;
     font-family: var(--font-sans);
     font-size: 1.0625rem;
     line-height: 1.6;
@@ -111,6 +110,16 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
+  }
+
+  /* Home page stack: the photos underneath show only their blank border until hovered */
+  .photo-stack > .polaroid:not(:last-child) .polaroid-caption {
+    opacity: 0;
+    transition: opacity 300ms;
+  }
+
+  .photo-stack > .polaroid:not(:last-child):is(:hover, :focus-visible) .polaroid-caption {
+    opacity: 1;
   }
 
   /* Home page: photos drop onto the desk one after another */

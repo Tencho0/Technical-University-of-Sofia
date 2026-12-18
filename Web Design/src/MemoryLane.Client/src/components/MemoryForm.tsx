@@ -99,7 +99,7 @@ export default function MemoryForm(props: MemoryFormProps) {
       <form
         noValidate
         onSubmit={handleSubmit}
-        className="flex flex-col gap-6 rounded-[14px] border-b-2 border-dashed border-line bg-white p-6 shadow-[0_12px_28px_-16px_rgb(27_42_65/0.3)] sm:p-9"
+        className="flex flex-col gap-6 rounded-[14px] border-b-2 border-dashed border-line bg-white p-5 shadow-[0_12px_28px_-16px_rgb(27_42_65/0.3)] sm:p-9"
       >
         <TextField label="Title" required {...field('title')} />
         <TextField
@@ -130,7 +130,7 @@ export default function MemoryForm(props: MemoryFormProps) {
           </Alert>
         )}
 
-        <div className="flex flex-wrap gap-3 pt-2">
+        <div className="flex flex-col gap-3 pt-2 sm:flex-row">
           <Button type="submit" variant="contained" size="large" loading={isSaving}>
             {submitLabel}
           </Button>
@@ -140,7 +140,7 @@ export default function MemoryForm(props: MemoryFormProps) {
         </div>
       </form>
 
-      <aside className="mx-auto w-full max-w-[300px] lg:sticky lg:top-28" aria-label="Preview">
+      <aside className="hidden lg:sticky lg:top-28 lg:block" aria-label="Preview">
         <p className="mb-5 text-center text-sm text-slate">How it will look in your diary</p>
         <MemoryCard memory={{ ...values, category: values.category || undefined }} tilt={-2} />
       </aside>

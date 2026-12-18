@@ -32,7 +32,8 @@ export default function Navbar() {
             Memories
           </NavLink>
           <Button component={Link} to="/memories/create" variant="contained" size="small" sx={{ minHeight: 38, px: { xs: 1.75, sm: 2.75 }, whiteSpace: 'nowrap' }}>
-            Add memory
+            <span className="sm:hidden">+ Add</span>
+            <span className="hidden sm:inline">Add memory</span>
           </Button>
         </div>
       </nav>

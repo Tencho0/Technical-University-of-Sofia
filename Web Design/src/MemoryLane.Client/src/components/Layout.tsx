@@ -11,11 +11,12 @@ export default function Layout() {
   }, [pathname])
 
   return (
-    <>
+    // overflow-x-clip keeps tilted photos from widening the page on phones
+    <div className="overflow-x-clip">
       <Navbar />
       <main className="mx-auto max-w-6xl px-5 pt-10 pb-24 sm:px-8 sm:pt-14">
         <Outlet />
       </main>
-    </>
+    </div>
   )
 }

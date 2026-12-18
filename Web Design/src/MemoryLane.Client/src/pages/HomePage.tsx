@@ -20,7 +20,7 @@ export default function HomePage() {
   const latest = sortByDate(memories ?? [], 'newest').slice(0, 3).reverse()
 
   return (
-    <section className="grid items-center gap-16 lg:min-h-[calc(100vh-14rem)] lg:grid-cols-[1.05fr_1fr] lg:gap-8">
+    <section className="grid items-center gap-14 sm:gap-16 lg:min-h-[calc(100vh-14rem)] lg:grid-cols-[1.05fr_1fr] lg:gap-8">
       <div>
         <h1 className="text-[clamp(3.1rem,7.4vw,6.4rem)] leading-[0.94] font-[360] text-navy">
           Keep the moments worth returning to.
@@ -29,7 +29,7 @@ export default function HomePage() {
           MemoryLane is a personal diary for your photos and the stories behind them. Give each
           moment a date and a place, and find it again whenever you want.
         </p>
-        <div className="mt-10 flex flex-wrap items-center gap-3">
+        <div className="mt-10 flex flex-col gap-3 sm:flex-row sm:items-center">
           <Button component={Link} to="/memories/create" variant="contained" size="large">
             Add a memory
           </Button>
@@ -51,7 +51,7 @@ export default function HomePage() {
         )}
 
         {latest.length > 0 && (
-          <div className="relative mx-auto aspect-[1/1.02] w-full max-w-[540px]">
+          <div className="photo-stack relative mx-auto aspect-[1/1.02] w-full max-w-[540px]">
             {latest.map((memory, index) => {
               const place = STACK[index + (STACK.length - latest.length)]
               return (
