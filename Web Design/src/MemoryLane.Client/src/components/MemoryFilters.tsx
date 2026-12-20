@@ -53,7 +53,11 @@ export default function MemoryFilters(props: MemoryFiltersProps) {
         </TextField>
       </div>
 
-      <div role="group" aria-label="Filter by category" className="flex flex-wrap gap-2">
+      <div
+        role="group"
+        aria-label="Filter by category"
+        className="-mx-5 flex gap-2 overflow-x-auto px-5 py-1 [scrollbar-width:none] sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0"
+      >
         {(['All', ...CATEGORIES] as const).map((value) => {
           const selected = value === category
           return (
@@ -64,7 +68,7 @@ export default function MemoryFilters(props: MemoryFiltersProps) {
               variant={selected ? 'filled' : 'outlined'}
               aria-pressed={selected}
               onClick={() => onCategoryChange(value)}
-              sx={selected ? undefined : { bgcolor: '#fff', borderColor: 'var(--ink-line)' }}
+              sx={{ flexShrink: 0, height: { xs: 38, sm: 34 }, ...(!selected && { bgcolor: '#fff', borderColor: 'var(--ink-line)' }) }}
             />
           )
         })}

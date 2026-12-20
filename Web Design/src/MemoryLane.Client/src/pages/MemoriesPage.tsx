@@ -104,7 +104,7 @@ export default function MemoriesPage() {
                   <h2 className="self-start text-5xl font-[300] sm:text-6xl text-navy lg:sticky lg:top-28 lg:text-7xl">
                     {group.year}
                   </h2>
-                  <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-8 sm:gap-y-12 xl:grid-cols-3">
+                  <ul className="grid grid-cols-2 gap-x-4 gap-y-8 sm:gap-x-8 sm:gap-y-12 md:grid-cols-3 lg:grid-cols-2 xl:grid-cols-3">
                     {group.memories.map((memory) => (
                       <li key={memory.id}>
                         <MemoryCard memory={memory} />

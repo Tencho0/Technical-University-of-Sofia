@@ -46,7 +46,7 @@ export default function MemoryDetailsPage() {
       <BackLink />
 
       <div className="mt-10 grid items-start gap-14 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:gap-20">
-        <figure className="polaroid mx-auto w-full max-w-[560px]" style={{ '--tilt': '-1.5deg' } as CSSProperties}>
+        <figure className="polaroid mx-auto w-full max-w-md lg:max-w-[560px]" style={{ '--tilt': '-1.5deg' } as CSSProperties}>
           <div className="polaroid-photo">
             <img src={memory.imageUrl} alt={memory.title} />
           </div>
@@ -83,7 +83,13 @@ export default function MemoryDetailsPage() {
         </div>
       </div>
 
-      <Dialog open={confirmOpen} onClose={() => setConfirmOpen(false)} maxWidth="xs" fullWidth>
+      <Dialog
+        open={confirmOpen}
+        onClose={() => setConfirmOpen(false)}
+        maxWidth="xs"
+        fullWidth
+        slotProps={{ paper: { sx: { m: 2, width: 'calc(100% - 32px)' } } }}
+      >
         <DialogTitle className="font-display! text-2xl! text-navy">Delete this memory?</DialogTitle>
         <DialogContent>
           <p className="text-slate">
@@ -99,7 +105,7 @@ export default function MemoryDetailsPage() {
           <Button onClick={() => setConfirmOpen(false)} sx={{ color: 'var(--ink-slate)' }}>
             Cancel
           </Button>
-          <Button variant="contained" color="error" onClick={handleDelete} loading={deleteMemory.isPending}>
+          <Button variant="contained" color="error" onClick={handleDelete} loading={deleteMemory.isPending} sx={{ whiteSpace: 'nowrap' }}>
             Delete memory
           </Button>
         </DialogActions>
